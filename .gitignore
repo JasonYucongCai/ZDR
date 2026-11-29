@@ -23,3 +23,15 @@ venv/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Rust build output and runtime
+target/
+runtime/
+
+# Python virtual environments
+env/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
