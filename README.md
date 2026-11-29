@@ -1,22 +1,9 @@
 # ZDR Arsenal
 
-A user-side safety arsenal exploring the **Zero Data Retention (ZDR)** problem
-space. Its focus is discouraging the misappropriation of users' conversation
-data for AI training by introducing intentionally-labeled, synthetic false
-material into a conversation.
+An experimental research repository about user-side questions concerning zero
+data retention. It does not ship a runnable retention or deletion tool and does
+not provide a server-side retention guarantee.
 
-> Experimental and investigational. This is not a demonstrated server-side
-> protection, deletion control, or enforcement mechanism.
+**[Setup and operation](SETUP_AND_OPERATION.md)** | [Research status page](_representations/index.html) | [License](LICENSE)
 
-## Repository layout
-
-| Path | Purpose |
-| --- | --- |
-| `_methodologies/` | Reusable procedures and review contracts. |
-| `_representations/` | Schemas and structured representations. |
-| `_source/` | Source code and project artifacts. |
-| `_tools/` | Runnable tools and launchers. |
-
-## License
-
-Licensed under the [Apache License 2.0](LICENSE).
+![ZDR research status page documenting the absence of a runnable retention service](_representations/screenshots/research-status.png)
